@@ -379,7 +379,7 @@ export default function GiftClient({ data }: Props) {
             &ldquo;رأس السنة دي أحلى بوجودك. جِهّزتلك مفاجأة صغيرة نحتفل بيها سوا في شتونا.&rdquo;
           </p>
           <button className="btn-primary" onClick={() => scrollTo('tree')}>
-            افتح هديتك 🎁
+            افتحي هديتك 🎁
           </button>
           <div
             onClick={() => scrollTo('tree')}
@@ -396,7 +396,7 @@ export default function GiftClient({ data }: Props) {
               gap: '6px',
             }}
           >
-            <span>اعمل سكرول وشوف المفاجأة</span>
+            <span>اعملي سكرول وشوفي المفاجأة</span>
             <span style={{ fontSize: '1.3rem' }}>↓</span>
           </div>
         </div>
@@ -414,9 +414,9 @@ export default function GiftClient({ data }: Props) {
 
           {!isTreeLit ? (
             <>
-              <h2 className="gift-title">ولع نور شجرة السنة ⭐</h2>
+              <h2 className="gift-title">ولّعي نور شجرة السنة ⭐</h2>
               <p className="description">
-                غمض عينك واتمنّى أمنية حلوة، وبعدها ولّع شجرتنا الاحتفالية!
+                اغمضي عينك واتمنّي أمنية حلوة، وبعدها ولّعي شجرتنا الاحتفالية!
               </p>
               <button
                 className="btn-primary"
@@ -425,7 +425,7 @@ export default function GiftClient({ data }: Props) {
                   setTimeout(launchConfetti, 100)
                 }}
               >
-                ولّع الشجرة 🎄
+                ولّعي الشجرة 🎄
               </button>
             </>
           ) : (
@@ -539,7 +539,7 @@ export default function GiftClient({ data }: Props) {
               </div>
 
               <p style={{ color: '#fbbf24', fontSize: '0.9rem', fontWeight: 'bold', letterSpacing: '0.1em' }}>
-                دوس هنا تفتح ألبوم رأس السنة 📖
+                دوسي هنا تفتحي ألبوم رأس السنة 📖
               </p>
             </div>
           ) : (
@@ -722,12 +722,12 @@ export default function GiftClient({ data }: Props) {
       <section id="date" className="gift-section">
         <div className="content-wrapper">
           <p className="subtitle">✦ تحت سماء رأس السنة ✦</p>
-          <h1 className="gift-title">راح تقضي كل رأس سنة وياي؟</h1>
+          <h1 className="gift-title">هتقضي كل رأس سنة معايا؟</h1>
 
           {!hasSaidYes ? (
             <>
               <div className="svg-container" style={{ position: 'relative', width: '180px', height: '180px', margin: '15px auto' }}>
-                <Image src="/images/bear-ask.jpg" alt="راح تقضي كل رأس سنة وياي؟" fill style={{ objectFit: 'cover', borderRadius: '50%', border: '2px solid rgba(251, 191, 36, 0.5)' }} unoptimized />
+                <Image src="/images/bear-ask.jpg" alt="هتقضي كل رأس سنة معايا؟" fill style={{ objectFit: 'cover', borderRadius: '50%', border: '2px solid rgba(251, 191, 36, 0.5)' }} unoptimized />
               </div>
 
               <div style={{ display: 'flex', gap: '1rem', alignItems: 'center', justifyContent: 'center', marginTop: '15px' }}>
@@ -755,7 +755,7 @@ export default function GiftClient({ data }: Props) {
                   }}
                   onClick={() => setNoCount(noCount + 1)}
                 >
-                  {['لأ', 'بلاش؟ 🥺', 'حتى تحت الشجرة؟', 'متأكد؟', 'كنت عارف إنك راح تقول إي!'][Math.min(noCount, 4)]}
+                  {['لأ', 'بلاش؟ 🥺', 'حتى تحت الشجرة؟', 'متأكدة؟', 'كنت عارف إنك هتقولي آه!'][Math.min(noCount, 4)]}
                 </button>
               </div>
             </>
@@ -766,10 +766,10 @@ export default function GiftClient({ data }: Props) {
                 <Image src="/images/bear-hug.gif" alt="احتفال سعيد برأس السنة" fill style={{ objectFit: 'cover', borderRadius: '50%', border: '2px solid rgba(251, 191, 36, 0.6)' }} unoptimized />
               </div>
               <h2 className="gift-title" style={{ color: '#fbbf24', fontSize: '2.2rem', marginTop: '10px' }}>
-                كنت عارف إنك راح تقول إي! 🎆❤️
+                كنت عارف إنك هتقولي آه! 🎆❤️
               </h2>
               <p className="description" style={{ color: '#fef3c7', fontSize: '1.05rem', margin: '10px auto' }}>
-                كل رأس سنة وإلى الأبد معاك يا حبيبي 🎁✨
+                كل رأس سنة وإلى الأبد معاك يا حبيبتي 🎁✨
               </p>
             </div>
           )}
@@ -780,7 +780,7 @@ export default function GiftClient({ data }: Props) {
       <footer style={{ textAlign: 'center', padding: '40px 15px 110px 15px', position: 'relative', zIndex: 20 }}>
         <div style={{ fontSize: '1.8rem', marginBottom: '8px' }}>🎄</div>
         <p style={{ color: '#fbbf24', fontStyle: 'italic', fontSize: '1.1rem' }}>
-          كل سنة وانت أجمل أمنية عندي بحبي لك ❤️
+          كل سنة وانتي أجمل أمنية عندي بحبي ليكي ❤️
         </p>
         <p style={{ fontSize: '0.8rem', color: '#94a3b8', marginTop: '6px', letterSpacing: '0.15em' }}>
           شتاءات دافئة • للأبد وإلى الأبد

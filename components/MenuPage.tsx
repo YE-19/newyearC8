@@ -11,7 +11,7 @@ export default function MenuPage({ onBack, onNext, onSelect }: MenuProps) {
     <div className="content-wrapper">
       <div style={{ textAlign: 'center', marginBottom: '1.5rem' }}>
         <h1 className="gift-title">اختاري <span>مفاجأة رأس السنة</span></h1>
-        <p className="description">دوس على أي ذكرى تشوفها</p>
+        <p className="description">دوسي على أي ذكرى تشوفيها</p>
       </div>
 
       {/* شبكة الاختيار بـ 4 مربعات */}
